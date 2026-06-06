@@ -1,5 +1,5 @@
 import React from "react";
-import bgImage from "../assets/music.jpeg";
+import bgImage from "../assets/music1.jpg";
 
 const Section1 = () => {
   return (

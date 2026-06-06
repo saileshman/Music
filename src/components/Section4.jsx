@@ -1,4 +1,9 @@
 import React from "react";
+import Moksh from "../assets/moksh.jpg"  // moksh img
+import Nagoya from "../assets/nagyog&diamond.jpg"; // Nagoya
+import MeetGreet from "../assets/meet&greet.jpg"; // meet&greet
+import Livesesson from "../assets/livesesson.jpg"; // Livesesson
+import Horns from "../assets/horn.jpg";
 
 const Section4 = () => {
   return (
@@ -33,25 +38,25 @@ const Section4 = () => {
           {[
             {
               col: "md:col-span-8 md:row-span-2",
-              img: "/assets/work1.jpg",
+              img: Moksh,
               title: "Moksh",
               tag: "Moksh · Jhamsikhel",
             },
             {
               col: "md:col-span-4",
-              img: "/assets/work2.jpg",
+              img: Nagoya,
               title: "Nagoya Diamond Hall",
               tag: "FOH · Japan",
             },
             {
               col: "md:col-span-4",
-              img: "/assets/work3.jpg",
+              img: Livesesson,
               title: "Live Session",
               tag: "Sound Valley Records",
             },
             {
               col: "md:col-span-5",
-              img: "/assets/work4.jpg",
+              img: MeetGreet,
               title: "Meet & Greet",
               tag: "Cobweb · UK",
             },
